@@ -2,3 +2,14 @@
 /* Vector snowflakes render consistently across platforms, including iOS. */
 .ornament { width: 190px; height: 190px; font-size: 0; opacity: .1; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%2331584d' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M50 7v86M13 28l74 44M87 28 13 72M50 7l-7 9m7-9 7 9m-7 77-7-9m7 9 7-9M13 28l11 1m-11-1 4 10m70-10-11 1m11-1-4 10M13 72l11-1m-11 1 4-10m70 10-11-1m11 1-4-10'/%3E%3C/svg%3E") center / contain no-repeat; }
 @media (max-width: 560px) { .ornament { width: 130px; height: 130px; } }
+
+.menu-page { padding-bottom: 48px; }
+.menu-page .hero { margin-bottom: 0; }
+.menu-page h1 { font-size: clamp(54px, 9vw, 72px); }
+.menu-list { position: relative; width: min(100%, 390px); margin: 0 auto 8px; padding: 0 10px; }
+.menu-list ul { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.menu-list li, .menu-drink { margin: 0; color: var(--pine); font-family: "Playfair Display", Georgia, serif; font-size: 18px; }
+.menu-list li::after { display: block; width: 22px; height: 1px; margin: 10px auto 0; background: rgba(201,157,91,.7); content: ""; }
+.menu-list h2 { margin: 25px 0 8px; color: var(--berry); font-size: 10px; font-weight: 600; letter-spacing: .19em; text-transform: uppercase; }
+.menu-drink { color: var(--pine-soft); font-style: italic; }
+@media (max-width: 560px) { .menu-list li, .menu-drink { font-size: 17px; } }
