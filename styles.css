@@ -13,3 +13,24 @@
 .menu-list h2 { margin: 25px 0 8px; color: var(--berry); font-size: 10px; font-weight: 600; letter-spacing: .19em; text-transform: uppercase; }
 .menu-drink { color: var(--pine-soft); font-style: italic; }
 @media (max-width: 560px) { .menu-list li, .menu-drink { font-size: 17px; } }
+
+/* Elevated printed-menu treatment, with list markers deliberately hidden. */
+.menu-page { background-image: radial-gradient(ellipse at 50% 0, rgba(201,157,91,.08), transparent 38%); }
+.menu-page .eyebrow { margin-top: 38px; letter-spacing: .24em; }
+.menu-page .divider { margin: 23px auto 25px; }
+.menu-list {
+  width: min(100%, 420px);
+  margin: 0 auto 10px;
+  padding: 18px 26px 22px;
+  border-top: 3px double rgba(201,157,91,.75);
+  border-bottom: 3px double rgba(201,157,91,.75);
+  background: linear-gradient(135deg, rgba(255,255,255,.52), rgba(255,255,255,.14));
+}
+.menu-list ul { gap: 0; list-style: none; }
+.menu-list li { position: relative; padding: 9px 4px; border-bottom: 1px solid rgba(201,157,91,.25); }
+.menu-list li::marker { content: ""; }
+.menu-list li::after { width: 0; height: 0; margin: 0; background: none; }
+.menu-list h2 { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 20px 0 9px; }
+.menu-list h2::before, .menu-list h2::after { width: 28px; height: 1px; background: rgba(201,157,91,.7); content: ""; }
+.menu-drink { padding-top: 2px; font-size: 20px; }
+@media (max-width: 560px) { .menu-list { padding: 14px 18px 18px; } }
