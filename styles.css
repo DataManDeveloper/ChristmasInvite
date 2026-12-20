@@ -56,3 +56,5 @@
 }
 .menu-page .menu-items > li::marker { content: none !important; display: none !important; }
 .menu-page .menu-items > li::after { display: none !important; content: none !important; }
+
+.detail .detail__footnote { margin-top: 4px; color: #9a9b95; font-family: 'DM Sans', sans-serif; font-size: 10px; font-weight: 400; letter-spacing: .01em; }
