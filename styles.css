@@ -69,3 +69,9 @@
 .photo-card:focus-visible { outline: 3px solid var(--berry); outline-offset: 3px; }
 @media (max-width: 680px) { .photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } }
 @media (max-width: 420px) { .photo-grid { gap: 8px; } .photo-card { padding: 4px; } }
+.photo-year { margin-top: clamp(58px, 9vw, 90px); padding-top: clamp(28px, 5vw, 46px); border-top: 1px solid rgba(201,157,91,.55); }
+.photo-year__header { margin-bottom: 24px; text-align: center; }
+.photo-year__header .eyebrow { margin: 0 0 13px; }
+.photo-year__header h2 { margin: 0; color: var(--pine); font-family: "Playfair Display", Georgia, serif; font-size: clamp(42px, 7vw, 64px); font-weight: 500; letter-spacing: -.045em; line-height: 1; }
+.photo-year__header h2 em { color: var(--berry); font-weight: 500; }
+.photo-year__header .divider { margin: 20px auto 0; }
